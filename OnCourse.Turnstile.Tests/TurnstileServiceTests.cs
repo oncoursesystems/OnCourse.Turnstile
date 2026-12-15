@@ -61,7 +61,7 @@ public class TurnstileServiceTests
         {
             Token = "test-token",
             SecretKey = "123",
-        });
+        }, TestContext.Current.CancellationToken);
 
         mockHttpMessageHandler.Protected().Verify("SendAsync", Times.Exactly(1), ItExpr.IsAny<HttpRequestMessage>(), ItExpr.IsAny<CancellationToken>());
         Assert.Equal(successResult, result?.Success);
