@@ -7,7 +7,7 @@
             "type": "process",
             "args": [
                 "build",
-                "${workspaceFolder}/AspNetCore.Turnstile.Mvc.csproj",
+                "${workspaceFolder}/OnCourse.Turnstile.Mvc.csproj",
                 "/property:GenerateFullPaths=true",
                 "/consoleloggerparameters:NoSummary;ForceNoAlign"
             ],
@@ -19,7 +19,7 @@
             "type": "process",
             "args": [
                 "publish",
-                "${workspaceFolder}/AspNetCore.Turnstile.Mvc.csproj",
+                "${workspaceFolder}/OnCourse.Turnstile.Mvc.csproj",
                 "/property:GenerateFullPaths=true",
                 "/consoleloggerparameters:NoSummary;ForceNoAlign"
             ],
@@ -33,7 +33,7 @@
                 "watch",
                 "run",
                 "--project",
-                "${workspaceFolder}/AspNetCore.Turnstile.Mvc.csproj"
+                "${workspaceFolder}/OnCourse.Turnstile.Mvc.csproj"
             ],
             "problemMatcher": "$msCompile"
         }
