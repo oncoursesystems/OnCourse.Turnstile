@@ -9,7 +9,7 @@ ASP.NET Core middleware for integrating [Cloudflare Turnstile CAPTCHA](https://d
 
 ## Requirements
 
-This package requires a secret key and a site key provided by [Cloudflare Turnstile](https://developers.cloudflare.com/turnstile/). You can obtain these keys by signing up for a free account on their website.
+This package requires .NET 10 or later. It also requires a secret key and a site key provided by [Cloudflare Turnstile](https://developers.cloudflare.com/turnstile/). You can obtain these keys by signing up for a free account on their website.
 
 ## Installing the NuGet Package
 
